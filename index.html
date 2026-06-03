@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animes</title>
+    <script src="js/consumirapi.js"></script>
+    <script src="js/utilidades.js"></script>
+    <meta name="description" content="Menú principal del taller práctico de JavaScript">
+    <meta name="author" content="Isaac contreras pacheco">
+</head>
+<body>
+    <h1>Animes</h1>
+    <table>
+        <tr>
+            <th>Título en inglés</th>
+            <th>Sinopsis</th>
+            <th>Año</th>
+            <th>Imagen</th>
+            <th>Número de episodios</th>
+        </tr>
+        <tbody id="tablaAnime"></tbody>
+    </table>
+    <script>
+        consumirAPI();
+    </script>
+</body>
+</html>
